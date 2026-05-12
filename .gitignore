@@ -1,0 +1,10 @@
+# Hermes 元数据（每台机独立）
+.bundled_manifest
+.curator_state
+.usage.json
+.usage.json.lock
+
+# 临时文件
+*.pyc
+__pycache__/
+.DS_Store
